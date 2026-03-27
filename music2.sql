@@ -68,8 +68,8 @@ INSERT INTO ArtistAlbums (artist_id, album_id) VALUES (1, 1), (2, 2), (3, 3);
 -- Треки (6)
 INSERT INTO Tracks (title, duration_seconds, album_id) VALUES 
 ('Numb', 187, 1),
-('Somewhere I Belong', 213, 1),
-('Poker Face', 237, 2),
+('Somewhere Belong', 213, 1),
+('Poker my Face', 237, 2),
 ('Paparazzi', 208, 2),
 ('Stan', 404, 3),
 ('The Way I Am', 290, 3);

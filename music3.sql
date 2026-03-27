@@ -21,5 +21,15 @@ WHERE name NOT LIKE '% %';
 -- 5. Название треков, которые содержат слово «мой» или «my»
 SELECT title 
 FROM Tracks
-WHERE title ILIKE '%мой%' OR title ILIKE '%my%';
+WHERE title ILIKE 'my'          -- Название состоит только из "my"
+   OR title ILIKE 'my %'        -- Слово в начале
+   OR title ILIKE '% my'        -- Слово в конце
+   OR title ILIKE '% my %'      -- Слово в середине
+   OR title ILIKE 'мой' 
+   OR title ILIKE 'мой %' 
+   OR title ILIKE '% мой' 
+   OR title ILIKE '% мой %';
+
+
+
 
